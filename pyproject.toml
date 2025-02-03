@@ -159,6 +159,7 @@ disable = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "src"]
+addopts = ["-Werror"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 required_plugins = ["pytest-asyncio", "pytest-mock"]
